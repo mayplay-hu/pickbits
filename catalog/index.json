@@ -2,10 +2,16 @@
   "source": "https://pickbits.mayplay.app",
   "syncedAt": "2026-12-09",
   "counts": {
-    "total": 402,
+    "total": 401,
     "web": 47,
     "image": 205,
-    "wallpaper": 150
+    "wallpaper": 149
+  },
+  "featuredCounts": {
+    "total": 45,
+    "web": 7,
+    "image": 23,
+    "wallpaper": 15
   },
   "items": [
     {
@@ -4783,6 +4789,145 @@
       "url": "https://pickbits.mayplay.app/#/item/ig-scrapbook?carrier=image"
     },
     {
+      "id": "st-5d64ece0-0092-454b-8b63-419b537c3a7b",
+      "title": "樱桃妹妹 夏日治愈大留白漫画",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "featured": true,
+      "palette": [
+        "#fdfbf7",
+        "#8ecae6",
+        "#e76f51",
+        "#f4a261",
+        "#264653"
+      ],
+      "tags": [
+        "治愈漫画",
+        "大留白"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-5d64ece0-0092-454b-8b63-419b537c3a7b?carrier=wallpaper"
+    },
+    {
+      "id": "st-2c60324d-ec97-436a-81ec-178b0e1d27bb",
+      "title": "红裙海浪小鱼妹 日系治愈大留白",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "featured": true,
+      "palette": [
+        "#fdfbf6",
+        "#56b4d3",
+        "#e84a5f",
+        "#f9d976",
+        "#2a5875"
+      ],
+      "tags": [
+        "治愈漫画",
+        "大留白"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-2c60324d-ec97-436a-81ec-178b0e1d27bb?carrier=wallpaper"
+    },
+    {
+      "id": "st-d3533700-b485-429e-8cc4-c1dfff25a634",
+      "title": "魔卡樱花少女 · 春日治愈大留白",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "featured": true,
+      "palette": [
+        "#fff9fb",
+        "#f9b4c8",
+        "#93c5fd",
+        "#fce38a",
+        "#5e3b4a"
+      ],
+      "tags": [
+        "治愈漫画",
+        "童年日漫"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-d3533700-b485-429e-8cc4-c1dfff25a634?carrier=wallpaper"
+    },
+    {
+      "id": "st-ef0c4551-7a38-4f0b-b79a-3d52713e6d2e",
+      "title": "卡皮巴拉 马卡龙情绪分区色块",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-dopamine",
+      "featured": true,
+      "palette": [
+        "#fbf6ec",
+        "#5ba4a4",
+        "#f3a35c",
+        "#e46e53",
+        "#4a3b32"
+      ],
+      "tags": [
+        "分区壁纸"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-ef0c4551-7a38-4f0b-b79a-3d52713e6d2e?carrier=wallpaper"
+    },
+    {
+      "id": "st-c5b01498-eaf1-43d2-92bd-bf3f1efce480",
+      "title": "海贼王 · 蓝鼻萌鹿乔巴羊毛毡微缩",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-felt",
+      "featured": true,
+      "palette": [
+        "#f7d6e2",
+        "#f08ca8",
+        "#8d5b4c",
+        "#72b5e8",
+        "#ffffff"
+      ],
+      "tags": [
+        "羊毛毡",
+        "热血日漫"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-c5b01498-eaf1-43d2-92bd-bf3f1efce480?carrier=wallpaper"
+    },
+    {
+      "id": "st-f38770e0-df10-4283-8ce7-6fa0159e9895",
+      "title": "海贼王 · 萌鹿船医 3D 盲盒手办",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-3d",
+      "featured": true,
+      "palette": [
+        "#faf2ee",
+        "#f08ca8",
+        "#8d5b4c",
+        "#72b5e8",
+        "#ffffff"
+      ],
+      "tags": [
+        "3d盲盒",
+        "热门日漫"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-f38770e0-df10-4283-8ce7-6fa0159e9895?carrier=wallpaper"
+    },
+    {
+      "id": "st-a8b5618e-3750-4ac9-a050-17d3b168c013",
+      "title": "狐兔最佳拍档 · 3D 软萌盲盒手办",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-3d",
+      "featured": true,
+      "palette": [
+        "#f5f2ea",
+        "#e07a38",
+        "#7fa6c4",
+        "#81b29a",
+        "#3a4e5c"
+      ],
+      "tags": [
+        "3d盲盒",
+        "欧美动画"
+      ],
+      "url": "https://pickbits.mayplay.app/#/item/st-a8b5618e-3750-4ac9-a050-17d3b168c013?carrier=wallpaper"
+    },
+    {
       "id": "st-567246a6-5f2b-4ec9-8ea4-8bd7b9dc5f15",
       "title": "海贼王 · 萌鹿乔巴软陶甜品捏捏",
       "carrier": "wallpaper",
@@ -5402,26 +5547,6 @@
       "url": "https://pickbits.mayplay.app/#/item/st-15eebb5c-8fcf-4734-bf76-c53a32d1aa2f?carrier=wallpaper"
     },
     {
-      "id": "st-c5b01498-eaf1-43d2-92bd-bf3f1efce480",
-      "title": "海贼王 · 蓝鼻萌鹿乔巴羊毛毡微缩",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-felt",
-      "featured": false,
-      "palette": [
-        "#f7d6e2",
-        "#f08ca8",
-        "#8d5b4c",
-        "#72b5e8",
-        "#ffffff"
-      ],
-      "tags": [
-        "羊毛毡",
-        "热血日漫"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-c5b01498-eaf1-43d2-92bd-bf3f1efce480?carrier=wallpaper"
-    },
-    {
       "id": "st-67550152-dbe7-4f26-9a4f-4cf55f8c22fb",
       "title": "鬼灭之刃 · Q 版兄妹羊毛毡微缩馆",
       "carrier": "wallpaper",
@@ -5799,26 +5924,6 @@
       "url": "https://pickbits.mayplay.app/#/item/st-1dc58d59-45f9-42a7-b2ec-e9e887f944ac?carrier=wallpaper"
     },
     {
-      "id": "st-a8b5618e-3750-4ac9-a050-17d3b168c013",
-      "title": "狐兔最佳拍档 · 3D 软萌盲盒手办",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-3d",
-      "featured": false,
-      "palette": [
-        "#f5f2ea",
-        "#e07a38",
-        "#7fa6c4",
-        "#81b29a",
-        "#3a4e5c"
-      ],
-      "tags": [
-        "3d盲盒",
-        "欧美动画"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-a8b5618e-3750-4ac9-a050-17d3b168c013?carrier=wallpaper"
-    },
-    {
       "id": "st-d99a7c70-9c31-474f-8ebb-b26c6083d4dd",
       "title": "天空青苔机器人 · 鲜花油画棒童话",
       "carrier": "wallpaper",
@@ -5837,26 +5942,6 @@
         "宫崎骏风"
       ],
       "url": "https://pickbits.mayplay.app/#/item/st-d99a7c70-9c31-474f-8ebb-b26c6083d4dd?carrier=wallpaper"
-    },
-    {
-      "id": "st-d3533700-b485-429e-8cc4-c1dfff25a634",
-      "title": "魔卡樱花少女 · 春日治愈大留白",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-scene",
-      "featured": false,
-      "palette": [
-        "#fff9fb",
-        "#f9b4c8",
-        "#93c5fd",
-        "#fce38a",
-        "#5e3b4a"
-      ],
-      "tags": [
-        "治愈漫画",
-        "童年日漫"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-d3533700-b485-429e-8cc4-c1dfff25a634?carrier=wallpaper"
     },
     {
       "id": "st-440ac162-829d-4f0a-b7da-9526e79e6ae0",
@@ -6674,26 +6759,6 @@
       "url": "https://pickbits.mayplay.app/#/item/st-c2686e94-9473-40fe-9ba3-cef224b57bfc?carrier=wallpaper"
     },
     {
-      "id": "st-f38770e0-df10-4283-8ce7-6fa0159e9895",
-      "title": "海贼王 · 萌鹿船医 3D 盲盒手办",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-3d",
-      "featured": false,
-      "palette": [
-        "#faf2ee",
-        "#f08ca8",
-        "#8d5b4c",
-        "#72b5e8",
-        "#ffffff"
-      ],
-      "tags": [
-        "3d盲盒",
-        "热门日漫"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-f38770e0-df10-4283-8ce7-6fa0159e9895?carrier=wallpaper"
-    },
-    {
       "id": "st-d81c50a8-9513-4bd4-850f-d0f8da78edec",
       "title": "咒术回战 · Q 版白发最强导师 暗黑 3D",
       "carrier": "wallpaper",
@@ -7133,26 +7198,6 @@
       "url": "https://pickbits.mayplay.app/#/item/st-7d157a76-d4f9-468a-917d-66792457a354?carrier=wallpaper"
     },
     {
-      "id": "st-2c60324d-ec97-436a-81ec-178b0e1d27bb",
-      "title": "红裙海浪小鱼妹 日系治愈大留白",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-scene",
-      "featured": false,
-      "palette": [
-        "#fdfbf6",
-        "#56b4d3",
-        "#e84a5f",
-        "#f9d976",
-        "#2a5875"
-      ],
-      "tags": [
-        "治愈漫画",
-        "大留白"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-2c60324d-ec97-436a-81ec-178b0e1d27bb?carrier=wallpaper"
-    },
-    {
       "id": "st-4fa2e099-9446-4657-8799-ab12858a0480",
       "title": "奶油垂耳小狗&粉耳兔 甜萌排排站",
       "carrier": "wallpaper",
@@ -7290,26 +7335,6 @@
         "分区壁纸"
       ],
       "url": "https://pickbits.mayplay.app/#/item/st-2c5a0174-7ffe-4e49-bdae-8179c355221f?carrier=wallpaper"
-    },
-    {
-      "id": "st-4875fd4a-45e8-424a-a3c1-7e49356028cf",
-      "title": "蜡笔小新&小白 3D 软萌盲盒分区卡",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-3d",
-      "featured": false,
-      "palette": [
-        "#f6efe6",
-        "#2b5b84",
-        "#e63946",
-        "#f4c95d",
-        "#ffffff"
-      ],
-      "tags": [
-        "3d盲盒",
-        "分区壁纸"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-4875fd4a-45e8-424a-a3c1-7e49356028cf?carrier=wallpaper"
     },
     {
       "id": "st-f05ed16b-acde-4d0f-9e96-94840ad6e568",
@@ -7512,25 +7537,6 @@
       "url": "https://pickbits.mayplay.app/#/item/st-b933778d-70c6-4614-8785-e3f731b36eff?carrier=wallpaper"
     },
     {
-      "id": "st-ef0c4551-7a38-4f0b-b79a-3d52713e6d2e",
-      "title": "卡皮巴拉 马卡龙情绪分区色块",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-dopamine",
-      "featured": false,
-      "palette": [
-        "#fbf6ec",
-        "#5ba4a4",
-        "#f3a35c",
-        "#e46e53",
-        "#4a3b32"
-      ],
-      "tags": [
-        "分区壁纸"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-ef0c4551-7a38-4f0b-b79a-3d52713e6d2e?carrier=wallpaper"
-    },
-    {
       "id": "st-c7951561-3952-4089-87dc-71fd23f7f5a2",
       "title": "羊毛毡粉红星之小精灵 微缩治愈",
       "carrier": "wallpaper",
@@ -7669,26 +7675,6 @@
         "复古游戏"
       ],
       "url": "https://pickbits.mayplay.app/#/item/st-ccd3c79e-ab31-4a9f-b695-acb251a4b870?carrier=wallpaper"
-    },
-    {
-      "id": "st-5d64ece0-0092-454b-8b63-419b537c3a7b",
-      "title": "樱桃妹妹 夏日治愈大留白漫画",
-      "carrier": "wallpaper",
-      "coverStyle": "wallpaper",
-      "category": "wp-scene",
-      "featured": false,
-      "palette": [
-        "#fdfbf7",
-        "#8ecae6",
-        "#e76f51",
-        "#f4a261",
-        "#264653"
-      ],
-      "tags": [
-        "治愈漫画",
-        "大留白"
-      ],
-      "url": "https://pickbits.mayplay.app/#/item/st-5d64ece0-0092-454b-8b63-419b537c3a7b?carrier=wallpaper"
     },
     {
       "id": "st-892c72a6-4fef-41ad-9894-e01db3884c84",

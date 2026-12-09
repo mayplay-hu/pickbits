@@ -1,0 +1,905 @@
+{
+  "source": "https://pickbits.mayplay.app",
+  "syncedAt": "2026-12-09",
+  "counts": {
+    "total": 45,
+    "web": 7,
+    "image": 23,
+    "wallpaper": 15
+  },
+  "items": [
+    {
+      "id": "st-5c03c3f6-8146-42a2-891b-684661da45a1",
+      "title": "Duskside · Evening Dream & Gratitude Diary",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "wellness",
+      "palette": [
+        "#db9cd6",
+        "#f3eae3",
+        "#dfb0d7",
+        "#503e5f"
+      ],
+      "tags": [
+        "晚霞渐变",
+        "晚安日记"
+      ],
+      "hasTokens": true,
+      "coverBytes": 17370,
+      "url": "https://pickbits.mayplay.app/#/item/st-5c03c3f6-8146-42a2-891b-684661da45a1?carrier=web"
+    },
+    {
+      "id": "st-052f21ec-9362-48db-95cd-e50be5c10dcc",
+      "title": "Kōji · Modern Japanese Hearth",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "dining",
+      "palette": [
+        "#120b06",
+        "#f2eee4",
+        "#472a1b",
+        "#987051"
+      ],
+      "tags": [
+        "暗调美食",
+        "餐厅订座"
+      ],
+      "hasTokens": true,
+      "coverBytes": 30222,
+      "url": "https://pickbits.mayplay.app/#/item/st-052f21ec-9362-48db-95cd-e50be5c10dcc?carrier=web"
+    },
+    {
+      "id": "st-defc87d9-d05c-44f4-981d-66a19617e464",
+      "title": "Soda Craft · Botanical Craft Sodas",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "dining",
+      "palette": [
+        "#f9f9f9",
+        "#f0cd4e",
+        "#926b3d",
+        "#f9e9a9"
+      ],
+      "tags": [
+        "清爽高饱和",
+        "精酿饮品"
+      ],
+      "hasTokens": true,
+      "coverBytes": 18220,
+      "url": "https://pickbits.mayplay.app/#/item/st-defc87d9-d05c-44f4-981d-66a19617e464?carrier=web"
+    },
+    {
+      "id": "st-9c749b0f-1030-490a-8cf3-0fca6731d8a3",
+      "title": "Sorbia · Sorbetto & Botanical Spritz",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "dining",
+      "palette": [
+        "#f2f2f0",
+        "#792a2e",
+        "#abac9e",
+        "#e6e8e0"
+      ],
+      "tags": [
+        "鲜明果感",
+        "夏日特调"
+      ],
+      "hasTokens": true,
+      "coverBytes": 21740,
+      "url": "https://pickbits.mayplay.app/#/item/st-9c749b0f-1030-490a-8cf3-0fca6731d8a3?carrier=web"
+    },
+    {
+      "id": "st-10a51e89-5b25-4ef8-aba9-644d979a2867",
+      "title": "Fjordline · Nordic Cabin Booking",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "travel",
+      "palette": [
+        "#edeee9",
+        "#b3b9b4",
+        "#5d594e",
+        "#e5e6e4"
+      ],
+      "tags": [
+        "北欧极简",
+        "酒店预订"
+      ],
+      "hasTokens": true,
+      "coverBytes": 21454,
+      "url": "https://pickbits.mayplay.app/#/item/st-10a51e89-5b25-4ef8-aba9-644d979a2867?carrier=web"
+    },
+    {
+      "id": "st-dfeac769-50f0-4df6-b11e-981d9bb2bec2",
+      "title": "Harbor Post · Coastal Airship & Sea-Mail Arcade",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "entertainment",
+      "palette": [
+        "#f1f1f2",
+        "#fbfcfb",
+        "#4450b4",
+        "#d3d3da"
+      ],
+      "tags": [
+        "复古街机",
+        "海邮调度"
+      ],
+      "hasTokens": true,
+      "coverBytes": 16102,
+      "url": "https://pickbits.mayplay.app/#/item/st-dfeac769-50f0-4df6-b11e-981d9bb2bec2?carrier=web"
+    },
+    {
+      "id": "st-a7b5676c-d602-4b85-b598-ab722d7b777c",
+      "title": "DoodleFox · Daily Sketch Club",
+      "carrier": "web",
+      "coverStyle": "miniprogram",
+      "category": "entertainment",
+      "palette": [
+        "#fffefa",
+        "#aad8e9",
+        "#f5f6f3",
+        "#aca49b"
+      ],
+      "tags": [
+        "童趣绘本",
+        "3d红熊猫"
+      ],
+      "hasTokens": true,
+      "coverBytes": 17300,
+      "url": "https://pickbits.mayplay.app/#/item/st-a7b5676c-d602-4b85-b598-ab722d7b777c?carrier=web"
+    },
+    {
+      "id": "st-c4827a7c-48ba-436f-8aca-9bf61fc74bb2",
+      "title": "真人实拍手势握持3D潮玩合成展板",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "object",
+      "palette": [
+        "#ffffff",
+        "#2563eb",
+        "#ef4444",
+        "#facc15",
+        "#22c55e"
+      ],
+      "tags": [
+        "手势合成",
+        "潮玩"
+      ],
+      "hasTokens": false,
+      "coverBytes": 47378,
+      "url": "https://pickbits.mayplay.app/#/item/st-c4827a7c-48ba-436f-8aca-9bf61fc74bb2?carrier=image"
+    },
+    {
+      "id": "st-07b5b540-2215-455c-b3e8-03c6577f25c0",
+      "title": "纯白底立体拼图与木格微缩收纳展板",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "object",
+      "palette": [
+        "#ffffff",
+        "#ff6b1a",
+        "#3b82f6",
+        "#facc15",
+        "#8b5e3c"
+      ],
+      "tags": [
+        "拼图",
+        "微缩收纳"
+      ],
+      "hasTokens": false,
+      "coverBytes": 42858,
+      "url": "https://pickbits.mayplay.app/#/item/st-07b5b540-2215-455c-b3e8-03c6577f25c0?carrier=image"
+    },
+    {
+      "id": "st-ecb33dc2-a3f0-474a-8745-168fbcf70c5b",
+      "title": "酸绿白格复古小票打印机夏日桌面板",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "object",
+      "palette": [
+        "#8bff5c",
+        "#ffffff",
+        "#ff7a00",
+        "#18181b",
+        "#facc15"
+      ],
+      "tags": [
+        "小票机",
+        "酸绿"
+      ],
+      "hasTokens": false,
+      "coverBytes": 36776,
+      "url": "https://pickbits.mayplay.app/#/item/st-ecb33dc2-a3f0-474a-8745-168fbcf70c5b?carrier=image"
+    },
+    {
+      "id": "st-59cc0426-22c2-4b1c-a3ea-8d7195e39937",
+      "title": "电紫底涂鸦彩带连笔萌猫窥探标",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "icon",
+      "palette": [
+        "#7e1bff",
+        "#ffffff",
+        "#121212",
+        "#d8ff29"
+      ],
+      "tags": [
+        "logo",
+        "连笔花体"
+      ],
+      "hasTokens": false,
+      "coverBytes": 13918,
+      "url": "https://pickbits.mayplay.app/#/item/st-59cc0426-22c2-4b1c-a3ea-8d7195e39937?carrier=image"
+    },
+    {
+      "id": "st-0a97b035-f075-4155-a8d0-3bad1e658cec",
+      "title": "芭比热粉彩虹同心环弹跳漫画字标",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "icon",
+      "palette": [
+        "#f73b82",
+        "#fff6dc",
+        "#141414",
+        "#ffd21e",
+        "#2962ff"
+      ],
+      "tags": [
+        "logo",
+        "漫画字效"
+      ],
+      "hasTokens": false,
+      "coverBytes": 12922,
+      "url": "https://pickbits.mayplay.app/#/item/st-0a97b035-f075-4155-a8d0-3bad1e658cec?carrier=image"
+    },
+    {
+      "id": "st-1bd674bc-4d1b-4deb-a205-7fcc311694d7",
+      "title": "明黄底圆润波普手写中文圆章标",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "icon",
+      "palette": [
+        "#ffe619",
+        "#ffffff",
+        "#ff9900",
+        "#141414"
+      ],
+      "tags": [
+        "中文字标",
+        "波普漫画"
+      ],
+      "hasTokens": false,
+      "coverBytes": 26468,
+      "url": "https://pickbits.mayplay.app/#/item/st-1bd674bc-4d1b-4deb-a205-7fcc311694d7?carrier=image"
+    },
+    {
+      "id": "st-78aeef38-d64f-4d3f-b2f8-150d2048e66b",
+      "title": "紫黄街头涂鸦3D萌童IP世界观",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "character",
+      "palette": [
+        "#7c3aed",
+        "#facc15",
+        "#ffffff",
+        "#d97706"
+      ],
+      "tags": [
+        "涂鸦",
+        "萌童"
+      ],
+      "hasTokens": false,
+      "coverBytes": 83078,
+      "url": "https://pickbits.mayplay.app/#/item/st-78aeef38-d64f-4d3f-b2f8-150d2048e66b?carrier=image"
+    },
+    {
+      "id": "st-ea7bd50a-6708-4c8d-b0c6-99c7bdbd8523",
+      "title": "潮流BJD人偶通缉令街头画报",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "character",
+      "palette": [
+        "#eae7e1",
+        "#1b1918",
+        "#b93b2b",
+        "#6b4f3b",
+        "#8c857b"
+      ],
+      "tags": [
+        "潮玩",
+        "街头"
+      ],
+      "hasTokens": false,
+      "coverBytes": 64596,
+      "url": "https://pickbits.mayplay.app/#/item/st-ea7bd50a-6708-4c8d-b0c6-99c7bdbd8523?carrier=image"
+    },
+    {
+      "id": "st-0efffb5b-7e93-42ea-bd30-7f37b0b8de1a",
+      "title": "薄荷珊瑚分栏孪生丧萌盲盒人偶",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "character",
+      "palette": [
+        "#2a9d8f",
+        "#e76f51",
+        "#1f2937",
+        "#f2b8a2"
+      ],
+      "tags": [
+        "双生ip",
+        "薄荷珊瑚"
+      ],
+      "hasTokens": false,
+      "coverBytes": 24860,
+      "url": "https://pickbits.mayplay.app/#/item/st-0efffb5b-7e93-42ea-bd30-7f37b0b8de1a?carrier=image"
+    },
+    {
+      "id": "ig-graph-colorful-bento",
+      "title": "亮蓝明黄积木产品 Bento 网页",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#123cdb",
+        "#f8dd0c",
+        "#ee3c29",
+        "#f8f1e7",
+        "#131315"
+      ],
+      "tags": [
+        "平面排版"
+      ],
+      "hasTokens": false,
+      "coverBytes": 33174,
+      "url": "https://pickbits.mayplay.app/#/item/ig-graph-colorful-bento?carrier=image"
+    },
+    {
+      "id": "ig-graph-blue-resume",
+      "title": "亮蓝斜纹黑卡履历网页",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#0647f8",
+        "#141518",
+        "#fff1e3",
+        "#ee83c8",
+        "#f5ef43"
+      ],
+      "tags": [
+        "界面设计"
+      ],
+      "hasTokens": false,
+      "coverBytes": 45050,
+      "url": "https://pickbits.mayplay.app/#/item/ig-graph-blue-resume?carrier=image"
+    },
+    {
+      "id": "ig-graph-neon-wireframe",
+      "title": "荧光青柠网格人物作品集",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#c5fa25",
+        "#142012",
+        "#2359ed",
+        "#e9c4ed",
+        "#faf5e9"
+      ],
+      "tags": [
+        "界面设计"
+      ],
+      "hasTokens": false,
+      "coverBytes": 28076,
+      "url": "https://pickbits.mayplay.app/#/item/ig-graph-neon-wireframe?carrier=image"
+    },
+    {
+      "id": "ig-graph-spark",
+      "title": "奶油纸多彩贴纸粗野网页",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#f8f6ee",
+        "#141417",
+        "#1847eb",
+        "#ef86c5",
+        "#e6ea39"
+      ],
+      "tags": [
+        "界面设计"
+      ],
+      "hasTokens": false,
+      "coverBytes": 36300,
+      "url": "https://pickbits.mayplay.app/#/item/ig-graph-spark?carrier=image"
+    },
+    {
+      "id": "st-54a45af9-732f-4bb3-b4dd-179a17d375c2",
+      "title": "钴蓝网格项目陈列网页",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#1849fa",
+        "#fff7e5",
+        "#151121",
+        "#cafa38",
+        "#edb2d6"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 36518,
+      "url": "https://pickbits.mayplay.app/#/item/st-54a45af9-732f-4bb3-b4dd-179a17d375c2?carrier=image"
+    },
+    {
+      "id": "st-31872a36-828e-4f9a-b5c0-7232e66dbc3c",
+      "title": "亮紫网格粉卡联系网页",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#8b2bef",
+        "#f1acd8",
+        "#151117",
+        "#d4fe46",
+        "#fff4f1"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 22080,
+      "url": "https://pickbits.mayplay.app/#/item/st-31872a36-828e-4f9a-b5c0-7232e66dbc3c?carrier=image"
+    },
+    {
+      "id": "st-b2d512a6-cec4-4dfa-836f-864b227cf772",
+      "title": "淡紫酸柠糖果品牌 Bento 网页",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#cdb6f1",
+        "#e1f64b",
+        "#ffa778",
+        "#151218",
+        "#fae8ec"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 21654,
+      "url": "https://pickbits.mayplay.app/#/item/st-b2d512a6-cec4-4dfa-836f-864b227cf772?carrier=image"
+    },
+    {
+      "id": "ig-graph-scrapbook-portfolio",
+      "title": "粉蓝旧纸拼贴作品集",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "style",
+      "palette": [
+        "#b9c1df",
+        "#d7c9df",
+        "#f8e7d9",
+        "#d8aec2"
+      ],
+      "tags": [
+        "拼贴"
+      ],
+      "hasTokens": false,
+      "coverBytes": 42180,
+      "url": "https://pickbits.mayplay.app/#/item/ig-graph-scrapbook-portfolio?carrier=image"
+    },
+    {
+      "id": "st-2d3b6cfb-e830-4bbd-bd58-efbf522757f0",
+      "title": "蜜桃粉彩铅角色手账",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "illustration",
+      "palette": [
+        "#f8d6cc",
+        "#f8e9bc",
+        "#d6a472",
+        "#afd0ad"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 67760,
+      "url": "https://pickbits.mayplay.app/#/item/st-2d3b6cfb-e830-4bbd-bd58-efbf522757f0?carrier=image"
+    },
+    {
+      "id": "st-ab49a169-4823-4adc-9657-23cba107f0e1",
+      "title": "暖白朱红斜字照片拼贴",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#f7eee2",
+        "#c11229",
+        "#191713",
+        "#63744b"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 44476,
+      "url": "https://pickbits.mayplay.app/#/item/st-ab49a169-4823-4adc-9657-23cba107f0e1?carrier=image"
+    },
+    {
+      "id": "st-86b30273-ae69-4f1f-92f3-b9e04f572854",
+      "title": "暖白靛蓝邮票照片拼贴",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#faf6ed",
+        "#104467",
+        "#4e8bb8",
+        "#99c6d5"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 31272,
+      "url": "https://pickbits.mayplay.app/#/item/st-86b30273-ae69-4f1f-92f3-b9e04f572854?carrier=image"
+    },
+    {
+      "id": "st-c1bd3bb5-9a08-43e5-a4d2-7c9583d178c1",
+      "title": "可可棕烘焙菜单",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "ad",
+      "palette": [
+        "#352017",
+        "#f8e4c0",
+        "#bd5623",
+        "#723b24"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 46284,
+      "url": "https://pickbits.mayplay.app/#/item/st-c1bd3bb5-9a08-43e5-a4d2-7c9583d178c1?carrier=image"
+    },
+    {
+      "id": "st-a79804a9-a0a9-4598-a73b-0741fa15bafc",
+      "title": "淡麻黄与橄榄绿照片手帐",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#eee5cb",
+        "#9a9862",
+        "#423929",
+        "#d8c594"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 40526,
+      "url": "https://pickbits.mayplay.app/#/item/st-a79804a9-a0a9-4598-a73b-0741fa15bafc?carrier=image"
+    },
+    {
+      "id": "st-bd4ceb5f-39f2-45ef-856e-eada218ee195",
+      "title": "莓粉写真工作室拼贴",
+      "carrier": "image",
+      "coverStyle": "image",
+      "category": "poster",
+      "palette": [
+        "#f3a7bb",
+        "#e84578",
+        "#fff3ed",
+        "#a12949"
+      ],
+      "tags": [],
+      "hasTokens": false,
+      "coverBytes": 33540,
+      "url": "https://pickbits.mayplay.app/#/item/st-bd4ceb5f-39f2-45ef-856e-eada218ee195?carrier=image"
+    },
+    {
+      "id": "st-5d64ece0-0092-454b-8b63-419b537c3a7b",
+      "title": "樱桃妹妹 夏日治愈大留白漫画",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "palette": [
+        "#fdfbf7",
+        "#8ecae6",
+        "#e76f51",
+        "#f4a261",
+        "#264653"
+      ],
+      "tags": [
+        "治愈漫画",
+        "大留白"
+      ],
+      "hasTokens": false,
+      "coverBytes": 22120,
+      "url": "https://pickbits.mayplay.app/#/item/st-5d64ece0-0092-454b-8b63-419b537c3a7b?carrier=wallpaper"
+    },
+    {
+      "id": "st-2c60324d-ec97-436a-81ec-178b0e1d27bb",
+      "title": "红裙海浪小鱼妹 日系治愈大留白",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "palette": [
+        "#fdfbf6",
+        "#56b4d3",
+        "#e84a5f",
+        "#f9d976",
+        "#2a5875"
+      ],
+      "tags": [
+        "治愈漫画",
+        "大留白"
+      ],
+      "hasTokens": false,
+      "coverBytes": 21242,
+      "url": "https://pickbits.mayplay.app/#/item/st-2c60324d-ec97-436a-81ec-178b0e1d27bb?carrier=wallpaper"
+    },
+    {
+      "id": "st-d3533700-b485-429e-8cc4-c1dfff25a634",
+      "title": "魔卡樱花少女 · 春日治愈大留白",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "palette": [
+        "#fff9fb",
+        "#f9b4c8",
+        "#93c5fd",
+        "#fce38a",
+        "#5e3b4a"
+      ],
+      "tags": [
+        "治愈漫画",
+        "童年日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 29820,
+      "url": "https://pickbits.mayplay.app/#/item/st-d3533700-b485-429e-8cc4-c1dfff25a634?carrier=wallpaper"
+    },
+    {
+      "id": "st-ef0c4551-7a38-4f0b-b79a-3d52713e6d2e",
+      "title": "卡皮巴拉 马卡龙情绪分区色块",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-dopamine",
+      "palette": [
+        "#fbf6ec",
+        "#5ba4a4",
+        "#f3a35c",
+        "#e46e53",
+        "#4a3b32"
+      ],
+      "tags": [
+        "分区壁纸"
+      ],
+      "hasTokens": false,
+      "coverBytes": 7480,
+      "url": "https://pickbits.mayplay.app/#/item/st-ef0c4551-7a38-4f0b-b79a-3d52713e6d2e?carrier=wallpaper"
+    },
+    {
+      "id": "st-c5b01498-eaf1-43d2-92bd-bf3f1efce480",
+      "title": "海贼王 · 蓝鼻萌鹿乔巴羊毛毡微缩",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-felt",
+      "palette": [
+        "#f7d6e2",
+        "#f08ca8",
+        "#8d5b4c",
+        "#72b5e8",
+        "#ffffff"
+      ],
+      "tags": [
+        "羊毛毡",
+        "热血日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 13600,
+      "url": "https://pickbits.mayplay.app/#/item/st-c5b01498-eaf1-43d2-92bd-bf3f1efce480?carrier=wallpaper"
+    },
+    {
+      "id": "st-f38770e0-df10-4283-8ce7-6fa0159e9895",
+      "title": "海贼王 · 萌鹿船医 3D 盲盒手办",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-3d",
+      "palette": [
+        "#faf2ee",
+        "#f08ca8",
+        "#8d5b4c",
+        "#72b5e8",
+        "#ffffff"
+      ],
+      "tags": [
+        "3d盲盒",
+        "热门日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 9452,
+      "url": "https://pickbits.mayplay.app/#/item/st-f38770e0-df10-4283-8ce7-6fa0159e9895?carrier=wallpaper"
+    },
+    {
+      "id": "st-a8b5618e-3750-4ac9-a050-17d3b168c013",
+      "title": "狐兔最佳拍档 · 3D 软萌盲盒手办",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-3d",
+      "palette": [
+        "#f5f2ea",
+        "#e07a38",
+        "#7fa6c4",
+        "#81b29a",
+        "#3a4e5c"
+      ],
+      "tags": [
+        "3d盲盒",
+        "欧美动画"
+      ],
+      "hasTokens": false,
+      "coverBytes": 11386,
+      "url": "https://pickbits.mayplay.app/#/item/st-a8b5618e-3750-4ac9-a050-17d3b168c013?carrier=wallpaper"
+    },
+    {
+      "id": "st-567246a6-5f2b-4ec9-8ea4-8bd7b9dc5f15",
+      "title": "海贼王 · 萌鹿乔巴软陶甜品捏捏",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-clay",
+      "palette": [
+        "#fdf2f5",
+        "#f08ca8",
+        "#8d5b4c",
+        "#72b5e8",
+        "#5c3a45"
+      ],
+      "tags": [
+        "软陶黏土",
+        "热血日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 11644,
+      "url": "https://pickbits.mayplay.app/#/item/st-567246a6-5f2b-4ec9-8ea4-8bd7b9dc5f15?carrier=wallpaper"
+    },
+    {
+      "id": "st-46c00d20-c878-4a70-b05e-eec87c7902a1",
+      "title": "月下白衣怪盗 · OLED 暗黑潮酷 3D",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-dark",
+      "palette": [
+        "#0f131f",
+        "#1e293b",
+        "#38bdf8",
+        "#f8fafc",
+        "#f43f5e"
+      ],
+      "tags": [
+        "暗黑潮酷",
+        "童年日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 12184,
+      "url": "https://pickbits.mayplay.app/#/item/st-46c00d20-c878-4a70-b05e-eec87c7902a1?carrier=wallpaper"
+    },
+    {
+      "id": "st-21ae029b-da1b-42d6-86e0-2a5c9edf4b57",
+      "title": "间谍过家家 · 阿尼亚表情多巴胺色块",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-dopamine",
+      "palette": [
+        "#fbf6ec",
+        "#f28ba8",
+        "#f7ce5b",
+        "#5b9aa9",
+        "#2b2d42"
+      ],
+      "tags": [
+        "热门日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 7798,
+      "url": "https://pickbits.mayplay.app/#/item/st-21ae029b-da1b-42d6-86e0-2a5c9edf4b57?carrier=wallpaper"
+    },
+    {
+      "id": "st-7f286c0c-b2c3-48e6-a4df-91fac61f791e",
+      "title": "链锯萌犬 · 橘色波奇塔羊毛毡微缩",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-felt",
+      "palette": [
+        "#b2d8ee",
+        "#f97316",
+        "#fde68a",
+        "#a8d5ba",
+        "#ffffff"
+      ],
+      "tags": [
+        "羊毛毡",
+        "热门日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 15372,
+      "url": "https://pickbits.mayplay.app/#/item/st-7f286c0c-b2c3-48e6-a4df-91fac61f791e?carrier=wallpaper"
+    },
+    {
+      "id": "st-c62408ba-31fe-481a-9240-30aeb407c659",
+      "title": "银魂 · 银发武士&定春草莓牛奶大留白",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-scene",
+      "palette": [
+        "#fcfbf8",
+        "#8ecae6",
+        "#f4a6b8",
+        "#e63946",
+        "#2d3a4b"
+      ],
+      "tags": [
+        "治愈漫画",
+        "搞笑日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 26452,
+      "url": "https://pickbits.mayplay.app/#/item/st-c62408ba-31fe-481a-9240-30aeb407c659?carrier=wallpaper"
+    },
+    {
+      "id": "st-d3a51d73-11c7-4fb5-8160-1b78bedc015d",
+      "title": "链锯萌犬 · 橘色波奇塔 3D 盲盒手办",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-3d",
+      "palette": [
+        "#fbf2ea",
+        "#f97316",
+        "#cbd5e1",
+        "#2b2d42",
+        "#5c3522"
+      ],
+      "tags": [
+        "3d盲盒",
+        "热门日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 6312,
+      "url": "https://pickbits.mayplay.app/#/item/st-d3a51d73-11c7-4fb5-8160-1b78bedc015d?carrier=wallpaper"
+    },
+    {
+      "id": "st-c6cb70f0-40dd-451f-a11c-ed4f1f3e3d7e",
+      "title": "蜡笔小新&小白 · 暖阳童话油画棒",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-oil",
+      "palette": [
+        "#7895b2",
+        "#f4a261",
+        "#e63946",
+        "#a7c957",
+        "#fffdf7"
+      ],
+      "tags": [
+        "油画棒",
+        "蜡笔小新"
+      ],
+      "hasTokens": false,
+      "coverBytes": 38138,
+      "url": "https://pickbits.mayplay.app/#/item/st-c6cb70f0-40dd-451f-a11c-ed4f1f3e3d7e?carrier=wallpaper"
+    },
+    {
+      "id": "st-a6ffcc67-a1a1-4c42-9bee-953bca5ac5a8",
+      "title": "咒术回战 · Q 版高专全员百变排排站",
+      "carrier": "wallpaper",
+      "coverStyle": "wallpaper",
+      "category": "wp-grid",
+      "palette": [
+        "#ffffff",
+        "#1e293b",
+        "#f472b6",
+        "#38bdf8",
+        "#f97316"
+      ],
+      "tags": [
+        "排排站",
+        "热门日漫"
+      ],
+      "hasTokens": false,
+      "coverBytes": 25280,
+      "url": "https://pickbits.mayplay.app/#/item/st-a6ffcc67-a1a1-4c42-9bee-953bca5ac5a8?carrier=wallpaper"
+    }
+  ]
+}
