@@ -1,0 +1,30 @@
+name: Bug Report
+description: Report an issue with the PICKBITS Agent Skill, CLI, showcase prompts, or website.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Agent Skill (skills/pickbits)
+        - CLI Script (pickbits.mjs)
+        - Showcase Prompt / Tokens
+        - Website (pickbits.mayplay.app)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include the command, style ID, or steps to reproduce.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: e.g. Node 22, Claude Code / Cursor / Codex / Antigravity
+    validations:
+      required: false

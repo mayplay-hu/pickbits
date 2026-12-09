@@ -1,0 +1,31 @@
+name: Style Request / Submission
+description: Suggest a visual, UI, or wallpaper aesthetic you would like to see on PICKBITS.
+title: "[Style]: "
+labels: ["style-request"]
+body:
+  - type: dropdown
+    id: carrier
+    attributes:
+      label: Style Category
+      options:
+        - Web / Mini-App UI (web)
+        - Image / Visual Generation (image)
+        - Mobile Wallpaper (wallpaper)
+    validations:
+      required: true
+  - type: input
+    id: vibe
+    attributes:
+      label: Aesthetic Direction / Keywords
+      description: Describe the palette, typography, craft medium, or mood.
+      placeholder: e.g. Swiss editorial brutalism, warm rice-paper bento, clay miniature diorama
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Use Case & Details
+      description: What product scenario or creative use case should this style fit?
+      placeholder: e.g. A boutique bakery ordering mini-app, or a dark-mode developer landing page
+    validations:
+      required: false
